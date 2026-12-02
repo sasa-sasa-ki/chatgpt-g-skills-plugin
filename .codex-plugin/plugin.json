@@ -1,0 +1,29 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "chatgpt-g-skills-plugin",
+  "version": "0.1.0",
+  "description": "Private design workflow using pinned Google Stitch Skills, DESIGN.md, and the canonical design charter.",
+  "author": {
+    "name": "sasa-sasa-ki"
+  },
+  "homepage": "https://workspace.sasanoha.dev/",
+  "extensions": {
+    "com.openai": {
+      "apps": "./.app.json",
+      "interface": {
+        "displayName": "G Skills",
+        "shortDescription": "Stitch Skills and DESIGN.md",
+        "longDescription": "美術室の公式Stitch SkillsとDESIGN.md、正本のデザイン憲章を参照する個人用デザイン支援。外部Stitchへの送信・実行は自動で行わない。",
+        "developerName": "sasa-sasa-ki",
+        "category": "Productivity",
+        "capabilities": [
+          "Interactive"
+        ],
+        "websiteURL": "https://workspace.sasanoha.dev/",
+        "defaultPrompt": [
+          "正本のデザイン憲章を優先し、G Skillsから対象に合う公式スキルを読み、製品固有のDESIGN.mdを作成・検証してください。"
+        ]
+      }
+    }
+  }
+}
